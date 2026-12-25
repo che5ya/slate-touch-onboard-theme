@@ -1,0 +1,133 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1592 432" width="1592" height="432" role="img">
+  <title>Slate Touch five-row keyboard design</title>
+  <rect width="1592" height="432" rx="18" fill="#1D2027" />
+  <rect x="20.000" y="20.000" width="92.000" height="72.000" rx="12" fill="#2E333D" />
+  <text x="66.000" y="57.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">Esc</text>
+  <rect x="120.000" y="20.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="166.000" y="57.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">`</text>
+  <rect x="220.000" y="20.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="266.000" y="57.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">1</text>
+  <rect x="320.000" y="20.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="366.000" y="57.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">2</text>
+  <rect x="420.000" y="20.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="466.000" y="57.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">3</text>
+  <rect x="520.000" y="20.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="566.000" y="57.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">4</text>
+  <rect x="620.000" y="20.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="666.000" y="57.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">5</text>
+  <rect x="720.000" y="20.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="766.000" y="57.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">6</text>
+  <rect x="820.000" y="20.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="866.000" y="57.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">7</text>
+  <rect x="920.000" y="20.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="966.000" y="57.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">8</text>
+  <rect x="1020.000" y="20.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="1066.000" y="57.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">9</text>
+  <rect x="1120.000" y="20.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="1166.000" y="57.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">0</text>
+  <rect x="1220.000" y="20.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="1266.000" y="57.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">-</text>
+  <rect x="1320.000" y="20.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="1366.000" y="57.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">=</text>
+  <rect x="1420.000" y="20.000" width="152.000" height="72.000" rx="12" fill="#2E333D" />
+  <text x="1496.000" y="57.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">⌫</text>
+  <rect x="20.000" y="100.000" width="142.000" height="72.000" rx="12" fill="#2E333D" />
+  <text x="91.000" y="137.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">⇥</text>
+  <rect x="170.000" y="100.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="216.000" y="137.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">q</text>
+  <rect x="270.000" y="100.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="316.000" y="137.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">w</text>
+  <rect x="370.000" y="100.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="416.000" y="137.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">e</text>
+  <rect x="470.000" y="100.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="516.000" y="137.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">r</text>
+  <rect x="570.000" y="100.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="616.000" y="137.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">t</text>
+  <rect x="670.000" y="100.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="716.000" y="137.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">y</text>
+  <rect x="770.000" y="100.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="816.000" y="137.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">u</text>
+  <rect x="870.000" y="100.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="916.000" y="137.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">i</text>
+  <rect x="970.000" y="100.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="1016.000" y="137.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">o</text>
+  <rect x="1070.000" y="100.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="1116.000" y="137.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">p</text>
+  <rect x="1170.000" y="100.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="1216.000" y="137.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">[</text>
+  <rect x="1270.000" y="100.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="1316.000" y="137.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">]</text>
+  <rect x="1370.000" y="100.000" width="202.000" height="72.000" rx="12" fill="#414753" />
+  <text x="1471.000" y="137.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">\</text>
+  <rect x="20.000" y="180.000" width="172.000" height="72.000" rx="12" fill="#2E333D" />
+  <text x="106.000" y="217.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">⇪</text>
+  <rect x="200.000" y="180.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="246.000" y="217.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">a</text>
+  <rect x="300.000" y="180.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="346.000" y="217.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">s</text>
+  <rect x="400.000" y="180.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="446.000" y="217.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">d</text>
+  <rect x="500.000" y="180.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="546.000" y="217.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">f</text>
+  <rect x="600.000" y="180.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="646.000" y="217.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">g</text>
+  <rect x="700.000" y="180.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="746.000" y="217.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">h</text>
+  <rect x="800.000" y="180.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="846.000" y="217.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">j</text>
+  <rect x="900.000" y="180.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="946.000" y="217.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">k</text>
+  <rect x="1000.000" y="180.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="1046.000" y="217.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">l</text>
+  <rect x="1100.000" y="180.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="1146.000" y="217.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">;</text>
+  <rect x="1200.000" y="180.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="1246.000" y="217.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">'</text>
+  <rect x="1300.000" y="180.000" width="272.000" height="72.000" rx="12" fill="#365D91" />
+  <text x="1436.000" y="217.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">↵</text>
+  <rect x="20.000" y="260.000" width="212.000" height="72.000" rx="12" fill="#2E333D" />
+  <text x="126.000" y="297.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">⇧</text>
+  <rect x="240.000" y="260.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="286.000" y="297.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">z</text>
+  <rect x="340.000" y="260.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="386.000" y="297.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">x</text>
+  <rect x="440.000" y="260.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="486.000" y="297.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">c</text>
+  <rect x="540.000" y="260.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="586.000" y="297.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">v</text>
+  <rect x="640.000" y="260.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="686.000" y="297.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">b</text>
+  <rect x="740.000" y="260.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="786.000" y="297.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">n</text>
+  <rect x="840.000" y="260.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="886.000" y="297.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">m</text>
+  <rect x="940.000" y="260.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="986.000" y="297.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">,</text>
+  <rect x="1040.000" y="260.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="1086.000" y="297.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">.</text>
+  <rect x="1140.000" y="260.000" width="92.000" height="72.000" rx="12" fill="#414753" />
+  <text x="1186.000" y="297.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">/</text>
+  <rect x="1240.000" y="260.000" width="232.000" height="72.000" rx="12" fill="#2E333D" />
+  <text x="1356.000" y="297.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">⇧</text>
+  <rect x="1480.000" y="260.000" width="92.000" height="72.000" rx="12" fill="#2E333D" />
+  <text x="1526.000" y="297.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">Del</text>
+  <rect x="20.000" y="340.000" width="132.000" height="72.000" rx="12" fill="#2E333D" />
+  <text x="86.000" y="377.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">Ctrl</text>
+  <rect x="160.000" y="340.000" width="132.000" height="72.000" rx="12" fill="#2E333D" />
+  <text x="226.000" y="377.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">Alt</text>
+  <rect x="300.000" y="340.000" width="152.000" height="72.000" rx="12" fill="#2E333D" />
+  <text x="376.000" y="377.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">한/영</text>
+  <rect x="460.000" y="340.000" width="592.000" height="72.000" rx="12" fill="#4B525F" />
+  <text x="756.000" y="377.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle" />
+  <rect x="1060.000" y="340.000" width="92.000" height="72.000" rx="12" fill="#2E333D" />
+  <text x="1106.000" y="377.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">←</text>
+  <rect x="1160.000" y="340.000" width="92.000" height="72.000" rx="12" fill="#2E333D" />
+  <text x="1206.000" y="377.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">→</text>
+  <rect x="1260.000" y="340.000" width="92.000" height="72.000" rx="12" fill="#2E333D" />
+  <text x="1306.000" y="377.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">↑</text>
+  <rect x="1360.000" y="340.000" width="92.000" height="72.000" rx="12" fill="#2E333D" />
+  <text x="1406.000" y="377.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">↓</text>
+  <rect x="1460.000" y="340.000" width="112.000" height="72.000" rx="12" fill="#2E333D" />
+  <text x="1516.000" y="377.000" fill="#F5F6FA" font-family="sans-serif" font-size="30" font-weight="500" text-anchor="middle" dominant-baseline="middle">⌄</text>
+</svg>

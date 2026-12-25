@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<keyboard id="SlateTouch" format="3.2" summary="Slate Touch - responsive desktop keyboard">
+  <include file="key_defs.xml" />
+  <panel filename="SlateTouch.svg">
+    <key id="ESC" group="controls" />
+    <key id="TLDE" group="letters" />
+    <key id="AE01" group="letters" />
+    <key id="AE02" group="letters" />
+    <key id="AE03" group="letters" />
+    <key id="AE04" group="letters" />
+    <key id="AE05" group="letters" />
+    <key id="AE06" group="letters" />
+    <key id="AE07" group="letters" />
+    <key id="AE08" group="letters" />
+    <key id="AE09" group="letters" />
+    <key id="AE10" group="letters" />
+    <key id="AE11" group="letters" />
+    <key id="AE12" group="letters" />
+    <key id="BKSP" group="controls" />
+    <key id="TAB" group="controls" />
+    <key id="AD01" group="letters" />
+    <key id="AD02" group="letters" />
+    <key id="AD03" group="letters" />
+    <key id="AD04" group="letters" />
+    <key id="AD05" group="letters" />
+    <key id="AD06" group="letters" />
+    <key id="AD07" group="letters" />
+    <key id="AD08" group="letters" />
+    <key id="AD09" group="letters" />
+    <key id="AD10" group="letters" />
+    <key id="AD11" group="letters" />
+    <key id="AD12" group="letters" />
+    <key id="BKSL" group="letters" />
+    <key id="CAPS" group="controls" />
+    <key id="AC01" group="letters" />
+    <key id="AC02" group="letters" />
+    <key id="AC03" group="letters" />
+    <key id="AC04" group="letters" />
+    <key id="AC05" group="letters" />
+    <key id="AC06" group="letters" />
+    <key id="AC07" group="letters" />
+    <key id="AC08" group="letters" />
+    <key id="AC09" group="letters" />
+    <key id="AC10" group="letters" />
+    <key id="AC11" group="letters" />
+    <key id="RTRN" group="controls" />
+    <key id="LFSH" group="controls" />
+    <key id="AB01" group="letters" />
+    <key id="AB02" group="letters" />
+    <key id="AB03" group="letters" />
+    <key id="AB04" group="letters" />
+    <key id="AB05" group="letters" />
+    <key id="AB06" group="letters" />
+    <key id="AB07" group="letters" />
+    <key id="AB08" group="letters" />
+    <key id="AB09" group="letters" />
+    <key id="AB10" group="letters" />
+    <key id="RTSH" group="controls" />
+    <key id="DELE" group="controls" />
+    <key id="LCTL" group="controls" />
+    <key id="LALT" group="controls" />
+    <key id="HANGUL" group="controls" keysym="0xff31" label="한/영" action="single-stroke" />
+    <key id="SPCE" group="controls" />
+    <key id="LEFT" group="controls" />
+    <key id="RGHT" group="controls" />
+    <key id="UP" group="controls" />
+    <key id="DOWN" group="controls" />
+    <key id="hide" group="controls" />
+  </panel>
+</keyboard>

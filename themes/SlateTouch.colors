@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<color_scheme name="Slate Touch" format="2.1">
+  <window type="keyboard"><color element="border" rgb="#1D2027" opacity="1.0"/></window>
+  <window type="key-popup"><color element="border" rgb="#535D70" opacity="1.0"/></window>
+  <layer><color element="background" rgb="#1D2027" opacity="1.0"/></layer>
+  <layer><color element="background" rgb="#1D2027" opacity="1.0"/></layer>
+  <key_group>
+    <color element="fill" prelight="true" rgb="#515969" opacity="1.0"/>
+    <color element="fill" rgb="#414753" opacity="1.0"/>
+    <color element="label" rgb="#F5F6FA" opacity="1.0"/>
+    <color element="stroke" rgb="#414753" opacity="1.0"/>
+    <color element="fill" pressed="true" rgb="#69788E"/>
+    <color element="fill" active="true" rgb="#496B9C"/>
+    <color element="fill" locked="true" rgb="#375783"/>
+    <key_group>
+      <color element="fill" rgb="#2E333D"/>
+      <color element="fill" pressed="true" rgb="#59677B"/>
+      <color element="label" rgb="#E0E5EF"/>
+      ESC TAB CAPS LFSH RTSH LCTL RCTL LALT RALT LWIN RWIN MENU BKSP DELE HOME END LEFT RGHT UP DOWN hide settings HANGUL layer
+    </key_group>
+    <key_group>
+      <color element="fill" rgb="#365D91"/>
+      <color element="fill" pressed="true" rgb="#547DAE"/>
+      <color element="label" rgb="#FFFFFF"/>
+      RTRN KPEN
+    </key_group>
+    <key_group>
+      <color element="fill" rgb="#4B525F"/>
+      SPCE
+    </key_group>
+    <key_group>
+      <color element="fill" rgb="#2E333D"/>
+      prediction correction wordlist
+    </key_group>
+  </key_group>
+</color_scheme>
